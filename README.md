@@ -28,7 +28,7 @@ to find Amazon stock analysis using hidstorcal data in Excel dashboard
 
 ## Contact
 
-Email: chaushivam1107@gmail.com
+Email: shivamchau1107@gmail.com
 
 LinkedIn:
-(Add your LinkedIn URL here) 
+(linkedin.com/in/shivam-shivam-160363410) 
